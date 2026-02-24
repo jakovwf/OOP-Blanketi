@@ -1,0 +1,12 @@
+Vrednost: 20 Kurs: 117.2 Oznaka: EUR
+
+Vrednost: 100 Kurs: 1 Oznaka: RSD
+
+Vrednost: 100 Kurs: 1 Oznaka: RSD
+
+Vrednost: 50 Kurs: 1 Oznaka: RSD
+
+Vrednost: 50 Kurs: 1 Oznaka: RSD
+
+Vrednost: 20 Kurs: 1 Oznaka: RSD
+
